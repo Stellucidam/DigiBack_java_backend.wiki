@@ -63,6 +63,7 @@ Si une erreur apparait, un message expliquant la raison de cette dernière est e
 En voici un exemple :
 ```json
 {
+  "http-status": 404,
   "error": "The requested resource could not be found."
 }
 ```
