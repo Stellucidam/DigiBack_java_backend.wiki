@@ -3,7 +3,11 @@
 - [Table des matières](#table-des-matières)
 - [List des endpoints](#list-des-endpoints)
     - [Authentification](#authentification)
+      - [`POST /auth/register`](#post-auth-register)
+      - [`POST /auth/login`](#post-auth-login)
+      - [`POST /auth/logout`](#post-auth-logout)
     - [Mouvements](#mouvemements)
+      - [`POST /movement/user/{idUser}/upload`](#post-movement-user-iduser-upload)
     - [Statistiques](#statistiques)
 - [Erreurs](#erreurs)
 
